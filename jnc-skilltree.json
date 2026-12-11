@@ -2,10 +2,10 @@
   "Skills": [
     {
       "Skill Name": "Lapse",
-      "Skill Position": "(16,4)",
+      "Skill Position": "(15,2)",
       "Skill Position Exact": {
-        "x": 1921,
-        "y": 517
+        "x": 1817,
+        "y": 205
       },
       "Skill Level": 1,
       "Skill Description": "Pour so much strength into your technique that it produces a different effect, examples include:\n\n- Gojo's pulling Limitless ripping and imploding material.\n- Naoya's frames freezing even the air to exponentially gain speed.\n- Yuki's virtual mass tipping over critical mass to create a black hole.\n\nLapse Effects are incredibly taxing, requiring quintuple the cursed energy required to use the base technique's effect",
@@ -37,10 +37,10 @@
     },
     {
       "Skill Name": "Maximum",
-      "Skill Position": "(15,5)",
+      "Skill Position": "(15,4)",
       "Skill Position Exact": {
         "x": 1817,
-        "y": 621
+        "y": 517
       },
       "Skill Level": 1,
       "Skill Description": "Push your innate technique to its limits, and release it in its pinnacle form.",
@@ -351,8 +351,8 @@
       {
         "id": 1,
         "name": "Lapse",
-        "x": 1921,
-        "y": 517,
+        "x": 1817,
+        "y": 205,
         "showActions": false,
         "level": 1,
         "description": "Pour so much strength into your technique that it produces a different effect, examples include:\n\n- Gojo's pulling Limitless ripping and imploding material.\n- Naoya's frames freezing even the air to exponentially gain speed.\n- Yuki's virtual mass tipping over critical mass to create a black hole.\n\nLapse Effects are incredibly taxing, requiring quintuple the cursed energy required to use the base technique's effect",
@@ -395,7 +395,7 @@
       {
         "id": 18,
         "x": 1817,
-        "y": 621,
+        "y": 517,
         "name": "Maximum",
         "showActions": false,
         "showTooltip": false,
@@ -750,8 +750,8 @@
         "isHovered": false,
         "lineStyle": "elbow",
         "bend": {
-          "x": 50.833333333333336,
-          "y": -12.5
+          "x": -1.666666666666662,
+          "y": -11.666666666666666
         }
       },
       {
@@ -1022,27 +1022,47 @@
       }
     ],
     "connectingFrom": null,
-    "skillIdCounter": 120,
+    "skillIdCounter": 119,
     "draggedSkill": null,
     "dragOffset": {
-      "x": 17.333333333333485,
-      "y": -14
+      "x": 75,
+      "y": 102.66666666666663
     },
     "draggedElement": {},
     "isDragging": false,
     "isLinking": false,
-    "hoveredSkill": null,
+    "hoveredSkill": {
+      "id": 24,
+      "x": 2129,
+      "y": 725,
+      "name": "Extrapersonal RCT",
+      "showActions": false,
+      "showTooltip": false,
+      "description": "As an Action, you may touch another creature and use the effects of Basic RCT on them.",
+      "maxPoints": 1,
+      "currentPoints": 0,
+      "requiredPoints": 0,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvYBqTmLZjjkzkHNz27cPZl5zSOqppciLG1nQsfmUKMQ&s=10",
+      "shouldAnimate": true,
+      "resources": [],
+      "size": 110,
+      "borderType": "solid",
+      "shape": "round",
+      "cost": 1,
+      "prerequisiteModeOverride": "global",
+      "exclusiveSkillIds": []
+    },
     "defaultMaxPoints": 5,
-    "dragStartTime": 1796935425048,
+    "dragStartTime": 1796956229338,
     "dragStartPos": {
-      "x": 1963.3333333333335,
-      "y": 788
+      "x": 1135,
+      "y": 434.66666666666663
     },
     "dragThreshold": 5,
     "showOptions": true,
     "panStart": {
-      "x": 1267,
-      "y": 157
+      "x": 542,
+      "y": 173
     },
     "treePosition": {
       "x": 0,
@@ -1068,7 +1088,7 @@
     "currentClassDescription": null,
     "inputText": "",
     "isLoading": false,
-    "historyIndex": 49,
+    "historyIndex": 47,
     "maxHistorySize": 50,
     "showImageSelector": false,
     "selectedImage": null,
@@ -1222,7 +1242,7 @@
     "overlayOpacity": "67",
     "showArrows": true,
     "showGlobalGrid": false,
-    "gridOpacity": "4",
+    "gridOpacity": "5",
     "gridSize": "104",
     "maxPoints": 56,
     "selectionBox": null,
@@ -1241,7 +1261,7 @@
     "defaultMaxSkillPoints": 1,
     "selectingDefaultImage": false,
     "showSkillNames": true,
-    "showPointsRemaining": false,
+    "showPointsRemaining": true,
     "skillSizePresets": {
       "small": 30,
       "medium": 60,
@@ -1253,11 +1273,11 @@
     "selectedConnection": null,
     "editingConnection": false,
     "controlPoints": [],
-    "addSkillOnClick": true,
+    "addSkillOnClick": false,
     "rightClickDeletesConnections": true,
     "currentXp": 0,
     "startSkillId": null,
-    "treeUnlockColor": "#02a5fd",
+    "treeUnlockColor": "#02a4fd",
     "treeUnlockBoxshadow": "0 0 5px rgba(0, 0, 0, 0.5)",
     "treeLockedColor": "#292929",
     "treeLockedBoxshadow": "0 0 5px rgba(0, 0, 0, 0.5)",
@@ -1271,8 +1291,8 @@
     "isSearching": false,
     "skillGoogleFontName": "Permanent Marker",
     "skillFontSize": 12,
-    "skillFontColor": "#ffd100",
-    "systemFontColor": "#ffd100",
+    "skillFontColor": "#49a3f6",
+    "systemFontColor": "#49a2f6",
     "systemFontName": "Permanent Marker",
     "systemFontSize": 12,
     "showNewsWindow": false,
